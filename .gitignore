@@ -1,0 +1,54 @@
+# ── CLAUDE ────────────────────────────────────────────────
+CLAUDE.md
+
+# ── Gradle ────────────────────────────────────────────────
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# ── Kotlin / Java ─────────────────────────────────────────
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# ── Spring Boot ───────────────────────────────────────────
+*.log
+logs/
+application-local.yml
+
+# ── SQLite ────────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Node / npm ────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ── Environment / secrets ─────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── IntelliJ IDEA ─────────────────────────────────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ── VS Code ───────────────────────────────────────────────
+.vscode/
+!.vscode/extensions.json
+
+# ── macOS ─────────────────────────────────────────────────
+.DS_Store
+*.DS_Store
+
+# ── Docker ────────────────────────────────────────────────
+docker/data/
+
+# ── Generated (SpringDoc / openapi-typescript) ────────────
+src/main/resources/static/
+frontend/src/types/api.ts
